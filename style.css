@@ -1,0 +1,122 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial,  sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  gap: 20px;
+  background: linear-gradient(160deg, #4682B4, #1E3C72);
+  color: white;
+}
+
+h2 {
+  margin-bottom: 15px;
+}
+
+button{
+  padding: 10px 20px;
+  margin-top: 15px;
+  background: #ffd700;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+#next-btn {
+  display: none;
+  margin: 20px auto 0; }
+
+button:hover {
+  background: #ffa500;
+  transform: scale(1.05);
+}
+
+#start-screen, #result-screen{
+  background: rgba(0, 0, 0, 0.2);
+  padding: 30px;
+  border-radius:12px;
+  text-align: center;
+  height: 25vh;
+}
+#start-screen {
+ padding-top: 60px;
+}
+
+#result-screen{
+ padding-top: 50px;
+}
+
+#quiz-box{
+  background: rgba(0, 0, 0, 0.2);
+  padding: 30px;
+  height: auto;
+  border-radius:12px;
+  text-align: center;
+  justify-content: center;
+}
+
+
+#start-screen:hover , #quiz-box:hover , #result-screen:hover {
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+  cursor: pointer;
+}
+
+#quiz-box , #result-screen{
+  display: none;
+}
+
+#options {
+display: grid;
+grid-template-columns: repeat(2, 250px);
+gap: 20px;
+}
+
+#options button{
+  background: #fff ;
+  color: #333;
+  font-weight: bold;
+}
+
+#options button:hover{
+  background: #4caf50;
+  color: white;
+}
+
+#score{
+  font-weight: bold;
+  font-size: large;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+
+@media (max-width: 600px) { 
+
+  body{
+     background: #1E3C72 #4682B4;
+  }
+  #start-screen, #quiz-box , #result-screen{
+    width: 90%;
+
+  }
+ 
+  #options {
+ display: flex;
+ flex-direction: column;
+}
+
+#result-screen , #start-screen{
+ padding-top: 43px;
+}
+   }
